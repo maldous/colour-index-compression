@@ -10,6 +10,18 @@ An experimental codec research repository exploring reversible transforms, model
 
 Research software. The repository contains prototypes and format experiments; it does not claim a production-ready codec or universal performance advantage. Existing experiment and execution controls remain applicable.
 
+## Maintaining this reference
+
+Use this public repository for historical research. The current product
+is [CIX](https://github.com/cix-project/cix). Keep their histories separate.
+
+For maintenance, branch from `develop` into `feature/<topic>` and propose a
+reviewed pull request back to `develop`. Stabilize an approved release on
+`release/<version>` before promotion to `main`. Branch urgent corrections
+from `main` using `hotfix/<topic>` and bring release and hotfix changes back
+to `develop`. No benchmark, publication or production activity follows from
+a branch change.
+
 ## Technical reference
 
 ## Local research checkpoint

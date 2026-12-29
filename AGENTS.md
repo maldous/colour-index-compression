@@ -1,3 +1,13 @@
+# Current repository scope
+
+This is the public research reference. Follow the [maintenance guide](README.md#maintaining-this-reference)
+for Gitflow. Use `develop` for reviewed integration and `main` as the stable
+branch. The historical references to private repository visibility and
+main-only work below are superseded. Existing ownership, benchmark stops,
+data and publication controls remain in force. Do not infer authorization
+to start a scheduler, run an experiment or publish a release from these
+historical records.
+
 # Approved operating-model migration — 2026-10-07
 
 Matthew approved the complete CIX implementation and operating plan, source SHA256
